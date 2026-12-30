@@ -1,2 +1,2 @@
-# -triglavion.github.io
+# triglavion.github.io
 Official website of Triglavion
